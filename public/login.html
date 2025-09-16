@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Bank App 3</title>
+    <link
+      rel="stylesheet"
+      href="./output.css"
+    />
+  </head>
+  <body>
+    <div class="flex h-screen w-full">
+      <div class="bg-blue-800 w-1/2 flex justify-center items-center">
+        <h1 class="text-white text-4xl">Column 1</h1>
+      </div>
+      <div class="w-1/2 flex flex-col p-3 justify-center items-center">
+        <div class="w-4/6">
+          <!-- Form Title/Header -->
+          <div class="my-4 text-center">
+            <h1 class="font-bold text-4xl mb-4">Login</h1>
+            <p class="text-gray-400">Create an account</p>
+          </div>
+          <div>
+          
+            <div class="flex flex-col mb-4">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="login_email"
+                placeholder="Email"
+                name="email"
+                class="border border-gray-400 w-full outline-none px-3 py-2 rounded-md"
+              />
+            </div>
+            <div class="flex flex-col mb-4">
+              <label for="pwd">Password</label>
+              <input
+                type="password"
+                id="login_password"
+                placeholder="Password"
+                name="pwd"
+                class="border border-gray-400 w-full outline-none px-3 py-2 rounded-md"
+              />
+            </div>
+       
+            <div class="my-5">
+                <input
+                  type="button"
+                  id="loginBtn"
+                  value="Login"
+                  class="bg-blue-700 w-full py-3 text-white border-none outline-none rounded-lg transition-colors duration-150 hover:bg-blue-800 cursor-pointer"
+                />
+            </div>
+    <span class="text-center"
+              >Not have account yet
+              <a
+                href="./index.html"
+                class="underline text-blue-500"
+                >Sign Up</a
+              >
+            </span>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./script.js"></script>
+</html>
